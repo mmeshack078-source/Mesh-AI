@@ -13,7 +13,7 @@ import {
 } from 'react-native';
 
 // WEKA URL YA BACKEND YAKO HAPA (Mfano: https://your-api.com/chat)
-const API_URL = 'https://mesh-ai-i3es.onrender.com';
+const API_URL = 'https://mesh-ai-i3es.onrender.com/api/chat';
 
 export default function App() {
   const [message, setMessage] = useState('');
