@@ -14,7 +14,7 @@ import {
   View,
 } from "react-native";
 
-const API_URL = "https://mesh-ai-i3es.onrender.com/api/chat";
+const API_URL = "const API_URL = "https://mesh-ai-i3es.onrender.com/api/chat";
 
 const COLORS = {
   background: "#FFF7FC",
